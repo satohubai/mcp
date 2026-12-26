@@ -18,6 +18,7 @@
 - **What this is.** The Sato Hub MCP server: tools over the scored index of what onchain agents are built from (frameworks, MCP servers, wallets, x402 and stablecoin payment rails, ERC-8004 identity, trading venues, agent skills), plus measured agent-economy numbers, Agent Passports, Preflight and Sato Route. This repo holds `@satohub/mcp`, the stdio shim for clients that cannot speak HTTP.
 - **What a Sato Score is.** A 0–100 measure of how **open, active and verifiable** a project is, computed from evidence only. It is **not** a safety, quality, security or returns grade, and self-reported is never treated as verified. [Methodology →](https://satohub.ai/sato-score?utm_source=github&utm_medium=mcp-repo&utm_campaign=onchain-agents)
 - **Non-custodial.** Nothing here signs a transaction, holds a key or moves funds. Route and swap tools return unsigned objects for your own signer, and every refusal names its rule.
+- **To act onchain.** Sato Agent: the onchain agent kit. One install gives any AI agent its own wallet, swaps, Hyperliquid perps, x402 payments and purchases, inside limits its owner sets. <https://satohub.ai/kit>
 
 ## Endpoint
 
