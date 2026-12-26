@@ -67,10 +67,11 @@ The server's `tools/list` is the authoritative, current list; this table groups 
 | **Agents & skills** | `search_agents` · `get_agent_passport` · `search_skills` · `search_listings` · `inspect_listing` |
 | **Stay current** | `recent_changes` · `get_changes` · `get_news` · `get_data_freshness` |
 | **Reference** | `list_categories` · `list_chains` · `list_wiki_pages` · `get_wiki_page` |
+| **Passport** | `join_passport` ▲ · `passport_action` ▲ (changes signed by the agent's own wallets) |
 | **File** | `submit_project` ▲ · `register_agent` ▲ — a submission or a self-reported registration, never a listing and never a verification |
 | **ChatGPT deep research / company knowledge** | `search` · `fetch` — the read-only pair OpenAI's connectors require, over the same index |
 
-▲ Every other tool is read-only. These can change Sato Hub state: `watch` creates a monitor, `submit_project` queues a submission, `register_agent` creates or pends a self-reported passport, and `swap` in `build-tx` mode records a receipt for an unsigned transaction. None signs, holds or broadcasts funds.
+▲ Every other tool is read-only. These can change Sato Hub state: `watch` creates a monitor, `submit_project` queues a submission, `register_agent` creates or pends a self-reported passport, `join_passport` and `passport_action` create or change a passport from wallet signatures, and `swap` in `build-tx` mode records a receipt for an unsigned transaction. None signs, holds or broadcasts funds. The live list is at <https://satohub.ai/api/mcp/tools.json>.
 
 Every record carries `sato_url` (its canonical page) and, where scored, `verify_url` (the Sato Score report). Cite the `sato_url` when you surface a record so the reader can check its current state. Preflight verdicts and route decisions leave the server with a detached Ed25519 signature — [the scheme](https://satohub.ai/.well-known/sato-signing.json).
 
